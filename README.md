@@ -11,3 +11,5 @@ This repository contains beginner-friendly Jupyter notebooks for learning Python
 - [The `Time` module](src/6.%20Time%20Module%20in%20Python.ipynb): working with time-related functions
 - [The `subprocess` module](src/7.%20Subprocess%20Module%20in%20Python.ipynb): running and managing system commands
 - [The `shutil` module](src/8.%20Shutil%20Module%20in%20Python.ipynb): high-level file operations such as copying and moving files
+- [The `random` module](src/9.%20Random%20Module%20in%20Python.ipynb): generating random numbers and making random selections
+- [The `math` module](src/10.%20Math%20Module%20in%20Python.ipynb): mathematical functions and constants

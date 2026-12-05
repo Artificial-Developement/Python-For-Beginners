@@ -9,3 +9,5 @@ This repository contains beginner-friendly tutorials and examples for learning P
 - While loops
 - Functions
 - Classes
+- Modules and packages
+- Lazy imports
